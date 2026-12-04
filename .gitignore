@@ -1,0 +1,24 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Imported assets
+*.import
+
+# Exported builds
+build/
+export/
+out/
+
+# Godot-specific
+*.tmp
+*.translation
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.code-workspace
